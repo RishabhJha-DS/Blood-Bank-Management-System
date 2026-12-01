@@ -55,7 +55,7 @@ The system consists of **9 entities**:
 
 ### ER Diagram
 
-![Blood Bank Management System ER Diagram](docs/er-diagram.png)
+![Blood Bank Management System ER Diagram](er-diagram.png)
 
 ---
 
